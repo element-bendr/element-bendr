@@ -4,7 +4,7 @@
 
 I turn customer problems into working web and AI systems. Self-employed since 2014, I find clients through referrals and take each project from first conversation to launch. Before that, I handled client-facing security incidents at HCL and led a content team.
 
-**[Play my résumé](https://e1m1-resume.element-bendr.workers.dev)** · [Read it instead](https://e1m1-resume.element-bendr.workers.dev/?resume) · [Email me](mailto:element.bendr@gmail.com)
+**[Play my résumé](https://e1m1-resume.element-bendr.workers.dev)** · [Read it instead](https://e1m1-resume.element-bendr.workers.dev/?resume) · [LinkedIn](https://www.linkedin.com/in/vijay-kumaran-12792616/) · [Email me](mailto:element.bendr@gmail.com)
 
 ## Selected work
 
