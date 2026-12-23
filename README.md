@@ -11,10 +11,10 @@ I turn customer problems into working web and AI systems. Self-employed since 20
 | Project | What it shows |
 | --- | --- |
 | **KPDC education websites** · [Degree College](https://www.kpcollege.in/) · [Law College](https://kalyanipatillawcollege.in/) | Three sites run from one staff admin panel. Staff upload notices and photos, and only authorised approvers can publish. 70 notices and 108 gallery images are live on free-tier hosting. |
-| **PCAS, AI job-search system** · private, walkthrough on request | Runs on Cloudflare and collects new openings daily, including 92 jobs from 23 employers in one day. Evidence-based scoring is built and tested. Designed so a person approves everything before it is sent. |
+| **PCAS, AI job-search system** · [Watch the demo](https://e1m1-resume.element-bendr.workers.dev/media/pcas-demo.mp4) (84 s) | Runs on Cloudflare and collects new openings daily, including 92 jobs from 23 employers in one day. Evidence-based scoring is built and tested. Designed so a person approves everything before it is sent. |
 | **SteelMade** · [Live site](https://steelmade.co.in/) · [Code](https://github.com/element-bendr/steelmade-cloudiary) | Furniture business website built with Next.js, Sanity for editing and Cloudinary for images. |
-| **ChronoQuill** · [Code](https://github.com/element-bendr/chronoquill) | Scheduled WhatsApp publishing that prevents duplicates and recovers after failures. |
-| **e1m1** · [Play it](https://e1m1-resume.element-bendr.workers.dev) | A 3D résumé that runs in the browser, built with React and Three.js. |
+| **ChronoQuill** · [Code](https://github.com/element-bendr/chronoquill) | Scheduled WhatsApp messages, sent at most once a day per chat even after a crash. One test kills the program mid-send to prove it. |
+| **e1m1** · [Play it](https://e1m1-resume.element-bendr.workers.dev) | My résumé as a 3D game for laptop, phone and tablet, built with React and Three.js. |
 
 More in my [public case studies](https://github.com/element-bendr/ai-automation-case-studies).
 
